@@ -1,0 +1,2 @@
+# Lifecycle scripts must keep LF line endings
+.figma/make/* text eol=lf

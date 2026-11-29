@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node / site React
+node_modules/
+dist/
+web/votescope-react/.figma/entity_refs.json
+
+# Système
+.DS_Store
+Thumbs.db
